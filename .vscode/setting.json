@@ -1,0 +1,42 @@
+{
+  "// COPILOT - off": "",
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "python": false
+  },
+  "github.copilot.editor.enableAutoCompletions": false,
+  "github.copilot.chat.enabled": false,
+  "chat.commandCenter.enabled": false,
+
+  "// INLINE SUGGESTIONS - off (covers all AI inline completion)": "",
+  "editor.inlineSuggest.enabled": false,
+
+  "// AUTOCOMPLETE / INTELLISENSE - off for exam practice": "",
+  "editor.quickSuggestions": {
+    "other": "off",
+    "comments": "off",
+    "strings": "off"
+  },
+  "editor.suggestOnTriggerCharacters": false,
+  "editor.acceptSuggestionOnEnter": "off",
+  "editor.tabCompletion": "off",
+  "editor.wordBasedSuggestions": "off",
+  "editor.parameterHints.enabled": false,
+  "editor.hover.enabled": false,
+
+  "// SNIPPETS - off": "",
+  "editor.snippetSuggestions": "none",
+
+  "// PYTHON - turn off auto-import and analysis hints": "",
+  "python.analysis.autoImportCompletions": false,
+  "python.analysis.indexing": false,
+  "python.analysis.completeFunctionParens": false,
+  "python.languageServer": "None",
+
+  "// FORMAT-ON-SAVE - off (the exam won't fix your formatting)": "",
+  "editor.formatOnSave": false,
+  "editor.formatOnType": false,
+  "editor.formatOnPaste": false
+}
